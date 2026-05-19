@@ -2,7 +2,7 @@
 
 - 🎖️ I have 500+ hours on modern warefare V 
 - ⬅️ I always turn right 
-- 💹 If you were to guess my height, youd be wrong 
+- 📊 If you were to guess my height, youd be wrong 
 - 📉 My hypothesis are always correct
 - 🥦 I am either inside or outside right now
 - 🕴️ My life goal is to have 500+ connections on linkedin 
